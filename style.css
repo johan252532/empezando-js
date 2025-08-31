@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    text-align: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aquamarine;
+}
+
+.contenedor{
+    display: flex;
+    align-items: center;    
+    gap: 20px;
+
+}
+
+
+.clima{
+    width: 300px;
+    height: 300px;
+    gap: 15px;
+    border-radius: 30px;
+    background-color: rgb(29, 29, 158);
+    box-shadow: inset;
+}
+
+.clima h1 {
+   margin-top: 90px;
+   margin-bottom: 20px;
+}
+
+.clima button{
+    border-radius: 15px;
+    padding: 10px;
+}
+
+
+.clima button:hover{
+    padding: 15px;
+}
